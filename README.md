@@ -65,4 +65,7 @@
 
 <p align="center"><sub>more: <a href="https://github.com/AdalOnShow/WorkNest">WorkNest (TanStack + Cloudflare)</a> · <a href="https://github.com/AdalOnShow/expo-roam">expo-roam</a> · <a href="https://github.com/AdalOnShow/nest-advanced-learning">nest-advanced-learning</a> · <a href="https://github.com/AdalOnShow/rag-learning-project-1">rag-learning</a></sub></p>
 
+<p align="center"><b>Open to junior full stack roles: Chattogram on-site, or remote.</b><br>
+<a href="https://sharifadal.me">Portfolio</a> · <a href="https://linkedin.com/in/adalonshow">LinkedIn</a> · <a href="mailto:adalonshow@gmail.com">adalonshow@gmail.com</a> · <a href="https://sharifadal.me/sharif-adal-resume-v3.pdf">Resume (PDF)</a></p>
+
 <p align="center"><sub>Cards drawn by <code>scripts/generate.mjs</code> · numbers redrawn every night by a GitHub Action</sub></p>
