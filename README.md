@@ -9,15 +9,15 @@
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-6m-dark.svg"><img src="assets/graph-6m-light.svg" width="100%" alt="Contributions in the last 6 months, with the count for each day."></picture>
 
 <!-- years:start -->
-<details><summary>Last 12 months: 1,216 contributions</summary>
+<details><summary>Last 12 months: 1,230 contributions</summary>
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-12m-dark.svg"><img src="assets/graph-12m-light.svg" width="100%" alt="Contributions in the last 12 months"></picture>
 
 </details>
 
-<details><summary>2027: 0 contributions</summary>
+<details><summary>2027: 14 contributions</summary>
 
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2027-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2027-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2027-dark.svg"><img src="assets/graph-2027-light.svg" width="100%" alt="0 contributions in 2027"></picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2027-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2027-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2027-dark.svg"><img src="assets/graph-2027-light.svg" width="100%" alt="14 contributions in 2027"></picture>
 
 </details>
 
